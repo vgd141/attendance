@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Total Minute Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background: #f7f7f7;
+    }
+    .container {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      width: 320px;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin: 5px 0 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      padding: 10px 15px;
+      border: none;
+      background: #4CAF50;
+      color: white;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    .result {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Total Minutes Calculator</h2>
+
+    <label for="hours">Hours:</label>
+    <input type="number" id="hours" placeholder="Enter hours">
+
+    <label for="minutes">Minutes:</label>
+    <input type="number" id="minutes" placeholder="Enter minutes">
+
+    <button onclick="calculateMinutes()">Calculate</button>
+
+    <p class="result">Total Minutes: <span id="result">0</span></p>
+  </div>
+
+  <script>
+    function calculateMinutes() {
+      const hours = Number(document.getElementById("hours").value);
+      const minutes = Number(document.getElementById("minutes").value);
+
+      const total = (hours * 60) + minutes;
+
+      document.getElementById("result").innerText = total;
+    }
+  </script>
+
+</body>
+</html>
